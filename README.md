@@ -20,7 +20,7 @@
 
 - Software Engineer focused on **Software Development & IT Solutions**
 - Currently learning **Cybersecurity & IT Infrastructure**
-- **2026 Goals**: CEH & OSCP Certifications
+- **2026 Goals**: CEH & Career as CyberSecurity
 
 <br clear="both"/>
 
