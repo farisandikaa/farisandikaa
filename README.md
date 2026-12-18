@@ -8,7 +8,7 @@
 
 <br clear="both"/>
 
-## 💫 About Me
+##  About Me
 
 <br>
 
@@ -25,7 +25,7 @@
 <br clear="both"/>
 
 
-## 🌐 Socials
+##  Socials
 
 <p align="left">
   <a href="https://linkedin.com/in/farisandikaa" target="_blank">
@@ -35,7 +35,7 @@
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,javascript,python,tailwind,bootstrap,react,next,vue,nuxt,laravel,threejs,mysql,mongodb,docker,figma,git,linux&perline=9"/>
@@ -43,7 +43,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farisandikaa&theme=radical"/>
