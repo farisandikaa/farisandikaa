@@ -50,8 +50,8 @@
 </p>
 
 <p align="center">
-  <!--<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=farisandikaa&theme=radical"/>
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=farisandikaa&theme=radical"/>-->
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=farisandikaa&theme=radical"/>
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=farisandikaa&theme=radical"/>
 </p>
 
 <p align="center">
